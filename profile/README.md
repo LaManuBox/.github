@@ -4,7 +4,7 @@ La Manubox : location de box de stockage (9, 15 et 20 m³) près d'Amiens, accè
 
 ## Aperçu
 
-![Démo du configurateur La Manubox](demo-configurateur.gif)
+![Démo du configurateur La Manubox](/demo-configurateur.gif)
 
 ## Équipe & Répartition
 
